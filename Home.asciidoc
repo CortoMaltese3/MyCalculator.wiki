@@ -1,0 +1,5 @@
+Welcome to the MyCalculator wiki!
+
+-Master repo consists of the main program (Project steps 1-6)
+
+-Branch repo consists of the rest of the program (Project steps 7-10)
